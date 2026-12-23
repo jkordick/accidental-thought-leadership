@@ -15,13 +15,21 @@
   - Tags: Tag1, Tag2            (optional; comma-separated)
 -->
 
-## 2026-12-04 | [AI Coding Summit Berlin](https://aicodingsummit.com/berlin/)
+## 2027-02-02 | [Swetugg Stockholm 2027](https://swetugg.se/stockholm/2027)
 
-### [Agentic AI Can Modernize It. But can you Prove it Did?](https://gitnation.com/contents/agentic-ai-can-modernize-it-but-can-you-prove-it-did)
+### [Agentic App Modernization: Yes, it works.](https://swetugg.se/stockholm/2027/sessions/agentic-app-modernization-yes-it-works)
+
+- Location: Stockholm, Sweden
+- Language: 🇬🇧
+- Tags: Talk, Agentic AI, Application Modernization
+
+## 2027-02-26 | [BOB 2027](https://bobkonf.de/2027/en/)
+
+### [Functional programmers are accidentally the best equipped for agentic coding](https://bobkonf.de/2027/kordick.html)
 
 - Location: Berlin, Germany
 - Language: 🇬🇧
-- Tags: Talk, Agentic AI, Application Modernization
+- Tags: Talk, Agentic AI, Functional Programming
 
 ## 2027-03-04 | [DevLand](https://www.devland.eu/de/)
 
